@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. B. R. Ambedkar",
+    "role": "Chairman, Drafting Committee",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2tC8sT4CqaGbadtOlgrLrdWA78MD9OgOD2A&s"
+  },
+  {
+    "id": 2,
+    "name": "Jawaharlal Nehru",
+    "role": "First Prime Minister",
+    "image": "https://cdn.britannica.com/49/9849-004-75880243/Jawaharlal-Nehru-photograph-Yousuf-Karsh-1956.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sardar Vallabhbhai Patel",
+    "role": "Deputy Prime Minister",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCcGTXKmPr-iCIn9waKk_In-p7uoWcCMp1Ag&s"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Rajendra Prasad",
+    "role": "First President of India",
+    "image": "https://cdn.britannica.com/09/193609-050-191C424F/Rajendra-Prasad.jpg?w=400&h=300&c=crop"
+  }
+]
